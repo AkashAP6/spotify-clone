@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <img src="assets/logo.png" alt="Spotify Logo" class="logo">
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="nav-item active">
+                        <img src="assets/library_icon.png" alt="Home" class="nav-icon">
+                        <span>Home</span>
+                    </li>
+                    <li class="nav-item">
+                        <img src="assets/library_icon.png" alt="Search" class="nav-icon">
+                        <span>Search</span>
+                    </li>
+                    <li class="nav-item">
+                        <img src="assets/library_icon.png" alt="Your Library" class="nav-icon">
+                        <span>Your Library</span>
+                    </li>
+                </ul>
+            </nav>
+            <div class="sidebar-playlists">
+                <h3>Playlists</h3>
+                <ul>
+                    <li>Create Playlist</li>
+                    <li>Liked Songs</li>
+                    <li>Your Episodes</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Header -->
+            <header class="main-header">
+                <div class="header-nav">
+                    <button class="nav-btn">
+                        <img src="assets/backward_icon.png" alt="Back">
+                    </button>
+                    <button class="nav-btn">
+                        <img src="assets/forward_icon.png" alt="Forward">
+                    </button>
+                </div>
+                <div class="header-actions">
+                    <button class="upgrade-btn">Upgrade</button>
+                    <div class="user-profile">
+                        <span>User</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Content -->
+            <main class="content">
+                <section class="greeting-section">
+                    <h1>Good afternoon</h1>
+                    <div class="greeting-cards">
+                        <div class="card">
+                            <img src="assets/card1img.jpeg" alt="Card 1">
+                            <span>Liked Songs</span>
+                        </div>
+                        <div class="card">
+                            <img src="assets/card2img.jpeg" alt="Card 2">
+                            <span>Discover Weekly</span>
+                        </div>
+                        <div class="card">
+                            <img src="assets/card3img.jpeg" alt="Card 3">
+                            <span>Daily Mix 1</span>
+                        </div>
+                        <div class="card">
+                            <img src="assets/card4img.jpeg" alt="Card 4">
+                            <span>Daily Mix 2</span>
+                        </div>
+                        <div class="card">
+                            <img src="assets/card5img.jpeg" alt="Card 5">
+                            <span>Daily Mix 3</span>
+                        </div>
+                        <div class="card">
+                            <img src="assets/card6img.jpeg" alt="Card 6">
+                            <span>Release Radar</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="recently-played">
+                    <h2>Made for you</h2>
+                    <div class="album-grid">
+                        <div class="album-card">
+                            <img src="assets/card1img.jpeg" alt="Album 1">
+                            <h3>Daily Mix 1</h3>
+                            <p>Red Hot Chili Peppers, Coldplay, Linkin Park and more</p>
+                        </div>
+                        <div class="album-card">
+                            <img src="assets/card2img.jpeg" alt="Album 2">
+                            <h3>Daily Mix 2</h3>
+                            <p>The Weeknd, Dua Lipa, Justin Bieber and more</p>
+                        </div>
+                        <div class="album-card">
+                            <img src="assets/card3img.jpeg" alt="Album 3">
+                            <h3>Daily Mix 3</h3>
+                            <p>Ed Sheeran, Taylor Swift, Adele and more</p>
+                        </div>
+                        <div class="album-card">
+                            <img src="assets/card4img.jpeg" alt="Album 4">
+                            <h3>Discover Weekly</h3>
+                            <p>Your weekly mixtape of fresh music. Enjoy new music...</p>
+                        </div>
+                        <div class="album-card">
+                            <img src="assets/card5img.jpeg" alt="Album 5">
+                            <h3>Release Radar</h3>
+                            <p>Catch all the latest music from artists you follow...</p>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <!-- Music Player -->
+    <div class="music-player">
+        <div class="player-info">
+            <img src="assets/card1img.jpeg" alt="Current Song" class="current-song-img">
+            <div class="song-details">
+                <h4>Song Title</h4>
+                <p>Artist Name</p>
+            </div>
+        </div>
+        <div class="player-controls">
+            <div class="control-buttons">
+                <button class="control-btn">
+                    <img src="assets/player_icon1.png" alt="Shuffle">
+                </button>
+                <button class="control-btn">
+                    <img src="assets/player_icon2.png" alt="Previous">
+                </button>
+                <button class="control-btn play-btn">
+                    <img src="assets/player_icon3.png" alt="Play">
+                </button>
+                <button class="control-btn">
+                    <img src="assets/player_icon4.png" alt="Next">
+                </button>
+                <button class="control-btn">
+                    <img src="assets/player_icon5.png" alt="Repeat">
+                </button>
+            </div>
+            <div class="progress-bar">
+                <span class="current-time">0:00</span>
+                <div class="progress-container">
+                    <div class="progress"></div>
+                </div>
+                <span class="total-time">3:45</span>
+            </div>
+        </div>
+        <div class="player-volume">
+            <button class="volume-btn">
+                <img src="assets/play_musicbar.png" alt="Volume">
+            </button>
+            <div class="volume-slider">
+                <div class="volume-progress"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
